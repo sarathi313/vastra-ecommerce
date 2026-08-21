@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VASTRA | Premium Fashion Marketplace</title>
+    <meta name="description" content="Discover India's finest fashion marketplace - Men, Women, Kids, Ethnic, Western, Footwear & Accessories.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="light-theme">
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <span>✨ FESTIVE OFFER: Extra 50% OFF on your first purchase! Use Code: <strong>FIRST50</strong></span>
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Dark/Light Mode">
+            <i class="fa-solid fa-moon"></i> <span id="theme-text">Dark Mode</span>
+        </button>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header">
+        <div class="nav-container">
+            <!-- Mobile Hamburger -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo" onclick="navigateTo('home')">
+                <span class="logo-text">VASTRA</span>
+                <span class="logo-subtitle">LUXURY FASHION</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="nav-links">
+                <a href="#" onclick="navigateTo('home')" class="nav-link active">Home</a>
+                <a href="#" onclick="filterByGender('Men')" class="nav-link">Men</a>
+                <a href="#" onclick="filterByGender('Women')" class="nav-link">Women</a>
+                <a href="#" onclick="filterByGender('Kids')" class="nav-link">Kids</a>
+                <a href="#" onclick="filterByGender('Unisex')" class="nav-link">Unisex</a>
+                <a href="#" onclick="filterByCategory(11)" class="nav-link">Footwear</a>
+                <a href="#" onclick="filterByCategory(14)" class="nav-link">Accessories</a>
+                <a href="#" onclick="filterByTag('new_arrival')" class="nav-link badge-link">New Arrivals <span class="nav-badge">HOT</span></a>
+                <a href="#" onclick="filterByTag('offers')" class="nav-link offer-link">Offers %</a>
+            </nav>
+
+            <!-- Header Action Icons -->
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="global-search-input" placeholder="Search kurtas, sarees, sneakers..." onkeyup="handleSearchKey(event)">
+                </div>
+
+                <!-- Wishlist Icon -->
+                <button class="action-btn" onclick="navigateTo('wishlist')" title="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-badge" id="wishlist-count">0</span>
+                </button>
+
+                <!-- Cart Icon -->
+                <button class="action-btn" onclick="navigateTo('cart')" title="Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-badge" id="cart-count">0</span>
+                </button>
+
+                <!-- User Account / Login Button -->
+                <div class="user-menu-wrapper" id="user-menu-wrapper">
+                    <!-- Dynamic user button rendered via JS -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main View Dynamic Container -->
+    <main id="app-view">
+        <!-- Rendered via JavaScript -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">VASTRA</div>
+                <p>India's ultimate luxury fashion marketplace for Men, Women, Kids, and Footwear. Style that defines you.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop Categories</h4>
+                <ul>
+                    <li><a href="#" onclick="filterByGender('Men')">Men's Indian & Western</a></li>
+                    <li><a href="#" onclick="filterByGender('Women')">Women's Sarees & Kurtis</a></li>
+                    <li><a href="#" onclick="filterByGender('Kids')">Kids & Newborn Wear</a></li>
+                    <li><a href="#" onclick="filterByCategory(11)">Men & Women Footwear</a></li>
+                    <li><a href="#" onclick="filterByCategory(14)">Watches & Bags</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#" onclick="navigateTo('orders')">Track Your Order</a></li>
+                    <li><a href="#">Returns & Exchanges Policy</a></li>
+                    <li><a href="#">Size Recommendation Guide</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Subscribe Newsletter</h4>
+                <p>Get exclusive early access to festive discounts & AI recommendations.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address...">
+                    <button onclick="toast('Subscribed to newsletter successfully!', 'success')">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 VASTRA Fashion Marketplace. All rights reserved. B.Tech IT Capstone Project.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Quick View & Size Guide Modals -->
+    <div class="modal-backdrop" id="modal-backdrop">
+        <div class="modal-content" id="modal-body">
+            <!-- Rendered dynamically -->
+        </div>
+    </div>
+
+    <!-- Application Script -->
+    <script src="js/app.js"></script>
+</body>
+</html>
